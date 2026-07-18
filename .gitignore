@@ -1,0 +1,121 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+#amplify-do-not-edit-begin
+amplify/\#current-cloud-backend
+amplify/.config/local-*
+amplify/logs
+amplify/mock-data
+amplify/mock-api-resources
+amplify/backend/amplify-meta.json
+amplify/backend/.temp
+build/
+dist/
+node_modules/
+aws-exports.js
+awsconfiguration.json
+amplifyconfiguration.json
+amplifyconfiguration.dart
+amplify-build-config.json
+amplify-gradle-config.json
+amplifytools.xcconfig
+.secret-*
+**.sample
+#amplify-do-not-edit-end
+
+/.vscode
+
+# Generated dependencies and build output excluded from the Organized Desktop import
+node_modules/
+node_modules_stale/
+.pnpm-store/
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+.turbo/
+.parcel-cache/
+.vite/
+.cache/
+coverage/
+.nyc_output/
+TestResults/
+.vs/
+obj/
+artifacts/
+dist/
+build/
+out/
+target/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+venv/
+.gradle/
+.terraform/
+.serverless/
+.aws-sam/
+.expo/
+Pods/
+
+# Local secrets and runtime data excluded from publication
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+secrets.json
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
