@@ -4,6 +4,8 @@
 
 This document outlines where environment isolation has been implemented and what remains to be done.
 
+> **Not in this repository (2026-10-06):** `pages/_app.tsx` — the file sections 2, 3 and 4 below point to for the GTM, LinkedIn and `page_info` wiring — was removed from this import by secret scanning (see `SECURITY_FILTERED_FILES.md`). Those three sections describe code you cannot read here; `src/utils/env.ts` and `components/ProjectEstimator.tsx` are present.
+
 ## ✅ Frontend Implementation (COMPLETE)
 
 ### 1. Environment Detection Utility

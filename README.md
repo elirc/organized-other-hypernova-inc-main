@@ -4,6 +4,8 @@ This is a Next.js project bootstrapped with [`create-plasmic-app`](https://www.n
 
 ## Getting Started
 
+> **Read this first — this copy is incomplete (checked 2026-10-06).** It is a single-commit import with files removed by secret scanning; `SECURITY_FILTERED_FILES.md` lists them: `pages/_app.tsx` (the Next.js app shell, where the GTM / LinkedIn / `page_info` tracking described in `docs/environment-isolation.md` lives) and `plasmic.json` (the Plasmic project config `create-plasmic-app` relies on). The `fabledocs/` architecture guide and user-story backlog that the `elirc/hypernova-inc-main` copy of this project carries are also absent. Expect the commands below to need those files restored before they behave as described; nothing here was run against this copy.
+
 First, run the development server:
 
 ```bash
